@@ -1,0 +1,144 @@
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #e0e0e0;
+    margin: 0;
+    padding: 10px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    
+}
+
+.header {
+    text-align: left;
+    font-style: italic;
+    color: #003780;
+}
+
+.name {
+    font-size: 50px;
+    color: #003780;
+    margin-bottom: 5px;
+}
+
+.email {
+    font-size: 18px;
+    font-style: normal;
+    color: #333;
+}
+
+.image {
+    width: 130px;
+    border-radius: 10px;
+    margin-left: 20px;
+    
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-style: italic;
+    font-size: 24px;
+    color: #003780;
+    font-family: "Georgia", serif;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.section p, .section ul, .section table {
+    font-size: 16px;
+    color: #222;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 16px;
+}
+
+th {
+    font-style: italic;
+    background-color: #003780;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+}
+
+hr {
+    border: 0;
+    border-top: 2px solid #003780;
+    margin-bottom: 10px;
+}
+
+.footer {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin-top: 30px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+.reference {
+    display: flex;
+    justify-content: space-between;
+}
+
+.column1, .column2 {
+    width: 45%;
+}
+
+
+
+
+/* body {
+            font-family: "Poppins", Arial, sans-serif;
+    background-color: #e0e0e0;
+    margin: 0;
+    padding: 10px;
+    color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+        }
+        .header {
+            font-style: italic;
+            font-size: medium;
+        }
+        .footer {
+            margin-top: 20px;
+            font-size: 12px;
+            text-align: center;
+            color: #666;
+        }
+.name {
+    font-size: 60px;
+    text-decoration: aquamarine;
+}
+
+.email {
+    font-size: 20px;;
+}
+
+.image {
+    
+      width: 130px;
+} */
